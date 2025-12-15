@@ -1,0 +1,324 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+}
+
+/* ================= HEADER ================= */
+.jk-header {
+    background: #8b0000;
+    color: #fff;
+}
+
+.header-top {
+    background: #5c0000;
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 20px;
+    font-size: 14px;
+}
+
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-area img {
+    height: 55px;
+}
+
+.dept-name h1 {
+    font-size: 22px;
+}
+
+.dept-name p {
+    font-size: 14px;
+    color: #ffdede;
+}
+
+/* NAV */
+.jk-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.jk-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative;
+}
+
+.jk-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: #ffd700;
+    transition: 0.3s;
+}
+
+.jk-nav a:hover::after {
+    width: 100%;
+}
+
+/* ================= HERO ================= */
+.hero-section {
+    background: linear-gradient(#7a0000, #4a0000);
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+}
+
+.hero-text p {
+    max-width: 650px;
+    margin: 10px auto 0;
+    font-size: 18px;
+}
+
+.btn-main {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: #0057c2;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* ================= INFO GRID ================= */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.info-box {
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* ================= ABOUT ================= */
+.about-highlight {
+    text-align: center;
+    padding: 50px 20px;
+    background: #eef3f8;
+}
+
+.about-highlight h2 {
+    font-size: 32px;
+    color: #1b4d89;
+}
+
+/* ================= REVENUE ================= */
+.revenue-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.apply-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.apply-btn {
+    background: #0077ff;
+    color: #fff;
+    padding: 14px 32px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* GRID */
+.revenue-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+/* ORDERS */
+.orders-section {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+}
+
+.tab {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    background: #dfe8f5;
+    border-radius: 6px;
+}
+
+.tab.active {
+    background: #0057c2;
+    color: #fff;
+}
+
+.order-list {
+    margin-top: 20px;
+    padding-left: 18px;
+}
+
+.order-list li {
+    margin-bottom: 10px;
+}
+
+/* OFFICIALS */
+.officials-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.official-card {
+    background: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.official-card img {
+    width: 100%;
+    max-width: 160px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+/* ================= LOGOS ================= */
+.services-logos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px 20px;
+    background: #fff;
+}
+
+.services-logos img {
+    width: 120px;
+    height: 110px;
+}
+
+/* ================= FOOTER ================= */
+.jk-footer-adv {
+    background: #4a0000;
+    color: #fff;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 50px 20px;
+}
+
+.footer-col h3 {
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-middle {
+    text-align: center;
+    padding: 15px;
+    background: #330000;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 15px;
+    background: #220000;
+    font-size: 13px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .revenue-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .header-main {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .jk-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+    }
+}

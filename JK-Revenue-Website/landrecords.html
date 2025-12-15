@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Land Records | JK Revenue Department</title>
+
+<style>
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+}
+
+/* ================= HEADER ================= */
+.jk-header {
+    background: linear-gradient(90deg, #7b0000, #9b0000);
+    color: #fff;
+}
+.header-top {
+    font-size: 14px;
+    padding: 6px 20px;
+    display: flex;
+    justify-content: space-between;
+    background: #650000;
+}
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    flex-wrap: wrap;
+}
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo-area img {
+    width: 48px;
+}
+.dept-name h1 {
+    font-size: 20px;
+}
+.dept-name p {
+    font-size: 13px;
+    opacity: 0.9;
+}
+.jk-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.jk-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+.jk-nav a:hover {
+    text-decoration: underline;
+}
+
+/* ================= LAND RECORDS ================= */
+.records-section {
+    padding: 60px 20px;
+}
+.records-container {
+    max-width: 1200px;
+    margin: auto;
+}
+.records-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.records-title h1 {
+    font-size: 32px;
+    color: #0d6efd;
+}
+.records-title p {
+    margin-top: 10px;
+    color: #555;
+    font-size: 15px;
+}
+
+/* GRID */
+.records-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+/* ================= LOGO STRIP ================= */
+.services-logos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px 20px;
+    flex-wrap: wrap;
+}
+.services-logos img {
+    height: 110px;
+}
+
+
+/* CARD */
+.record-card {
+    background: #fff;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.record-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.15);
+}
+.record-card h3 {
+    margin-bottom: 12px;
+    color: #0d6efd;
+}
+.record-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+}
+.record-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: #0d6efd;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+}
+.record-btn:hover {
+    background: #084298;
+}
+
+/* ================= FOOTER ================= */
+.jk-footer {
+    background: linear-gradient(90deg, #650000, #3d0000);
+    color: #fff;
+    padding-top: 40px;
+}
+.footer-top {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 0 20px 30px;
+}
+.footer-top h3 {
+    margin-bottom: 12px;
+    color: #ffd700;
+}
+.footer-top p,
+.footer-top li {
+    font-size: 14px;
+    line-height: 1.6;
+}
+.footer-top ul {
+    list-style: none;
+}
+.footer-top a {
+    color: #fff;
+    text-decoration: none;
+}
+.footer-top a:hover {
+    text-decoration: underline;
+}
+.footer-middle {
+    text-align: center;
+    padding: 15px;
+    background: #2b0000;
+    font-size: 14px;
+}
+.footer-bottom {
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    background: #1f0000;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .header-main {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    .jk-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .footer-top {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="jk-header">
+    <div class="header-top">
+        <span>Government of Jammu & Kashmir</span>
+        <span>JK Revenue Department</span>
+    </div>
+
+    <div class="header-main">
+        <div class="logo-area">
+            <img src="./img/logo/ChatGPT Image Dec 15, 2025, 02_00_34 PM.png" alt="Logo">
+            <div class="dept-name">
+                <h1>JK Revenue Department</h1>
+                <p>Land & Revenue Administration</p>
+            </div>
+        </div>
+
+        <nav class="jk-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="landrecords.html">Land Records</a></li>
+                <li><a href="grievance.html">Grievance</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- ================= LAND RECORDS ================= -->
+<section class="records-section">
+    <div class="records-container">
+
+        <div class="records-title">
+            <h1>Land Records</h1>
+            <p>Access land related information and services digitally</p>
+        </div>
+
+        <div class="records-grid">
+
+            <div class="record-card">
+                <h3>Jamabandi (ROR)</h3>
+                <p>View Record of Rights including ownership, cultivation, and land details.</p>
+                <a href="#" class="record-btn">View Records</a>
+            </div>
+
+            <div class="record-card">
+                <h3>Mutation Status</h3>
+                <p>Track mutation applications and check approval status online.</p>
+                <a href="#" class="record-btn">Check Status</a>
+            </div>
+
+            <div class="record-card">
+                <h3>Cadastral Maps</h3>
+                <p>Digitized land maps and survey details for villages and districts.</p>
+                <a href="#" class="record-btn">View Maps</a>
+            </div>
+
+            <div class="record-card">
+                <h3>Property Verification</h3>
+                <p>Verify land ownership details for transparency and dispute reduction.</p>
+                <a href="#" class="record-btn">Verify</a>
+            </div>
+
+            <div class="record-card">
+                <h3>Revenue Extracts</h3>
+                <p>Download certified revenue extracts and official land documents.</p>
+                <a href="#" class="record-btn">Download</a>
+            </div>
+
+            <div class="record-card">
+                <h3>Online Services</h3>
+                <p>Apply for land-related services through the digital portal.</p>
+                <a href="#" class="record-btn">Apply Online</a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- ================= LOGOS ================= -->
+    <!-- ================= LOGO STRIP ================= -->
+    <div class="services-logos">
+        <img src="./img/logo/e-gazette.png" alt="Data Gov Logo">
+        <img src="./img/logo/eci.png" alt="Digital India Logo">
+        <img src="./img/logo/goidirectory.png" alt="MyGov Logo">
+        <img src="./img/logo/incredible-india.png" alt="OpenData Logo">
+        <img src="./img/logo/open-data2.png" alt="eGazette Logo">
+        <img src="./img/logo/pg-portal.png" alt="eGazette Logo">
+    </div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="jk-footer">
+    <div class="footer-top">
+        <div>
+            <h3>JK Revenue Department</h3>
+            <p>Land records & revenue services across Jammu & Kashmir.</p>
+        </div>
+        <div>
+            <h3>Important Links</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3>Citizen Services</h3>
+            <ul>
+                <li>Jamabandi</li>
+                <li>Mutation</li>
+                <li>Land Maps</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p>Email: revenue-jk@gov.in</p>
+            <p>Office Hours: 10 AM – 5 PM</p>
+        </div>
+    </div>
+
+    <div class="footer-middle">
+        Transparency | Accountability | Digital Governance | Citizen First
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 JK Revenue Department | Academic Purpose
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | JK Revenue Department</title>
+
+<style>
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+}
+
+/* ================= HEADER ================= */
+.jk-header {
+    background: linear-gradient(90deg, #7b0000, #9b0000);
+    color: #fff;
+}
+
+.header-top {
+    font-size: 14px;
+    padding: 6px 20px;
+    display: flex;
+    justify-content: space-between;
+    background: #650000;
+}
+
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    flex-wrap: wrap;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-area img {
+    width: 48px;
+}
+
+.dept-name h1 {
+    font-size: 20px;
+}
+.dept-name p {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.jk-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.jk-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+.jk-nav a:hover {
+    text-decoration: underline;
+}
+
+/* ================= CONTACT ================= */
+.contact-page {
+    padding: 60px 20px;
+}
+
+.contact-container {
+    max-width: 1100px;
+    margin: auto;
+    background: #fff;
+    padding: 45px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.contact-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact-title h1 {
+    font-size: 32px;
+    color: #0d6efd;
+}
+.contact-title p {
+    font-size: 15px;
+    color: #555;
+    margin-top: 10px;
+}
+
+/* GRID */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+/* FORM */
+.contact-form h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.field {
+    flex: 1;
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+    color: #555;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.submit-btn {
+    background: #0d6efd;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+.submit-btn:hover {
+    background: #084298;
+}
+
+/* INFO */
+.contact-info {
+    background: #f3f6fb;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.contact-info h3 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.contact-info p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+/* ================= LOGO STRIP ================= */
+.services-logos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px 20px;
+    flex-wrap: wrap;
+}
+.services-logos img {
+    height: 110px;
+}
+/* ================= FOOTER ================= */
+.jk-footer {
+    background: linear-gradient(90deg, #650000, #3d0000);
+    color: #fff;
+    padding-top: 40px;
+}
+
+.footer-top {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 0 20px 30px;
+}
+
+.footer-top h3 {
+    margin-bottom: 12px;
+    color: #ffd700;
+}
+
+.footer-top p,
+.footer-top li {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-top ul {
+    list-style: none;
+}
+
+.footer-top a {
+    color: #fff;
+    text-decoration: none;
+}
+.footer-top a:hover {
+    text-decoration: underline;
+}
+
+.footer-middle {
+    text-align: center;
+    padding: 15px;
+    background: #2b0000;
+    font-size: 14px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    background: #1f0000;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .header-main {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    .jk-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .footer-top {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .contact-container {
+        padding: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="jk-header">
+    <div class="header-top">
+        <span>Government of Jammu & Kashmir</span>
+        <span>JK Revenue Department</span>
+    </div>
+
+    <div class="header-main">
+        <div class="logo-area">
+            <img src="./img/logo/ChatGPT Image Dec 15, 2025, 02_00_34 PM.png" alt="Logo">
+            <div class="dept-name">
+                <h1>JK Revenue Department</h1>
+                <p>Land & Revenue Administration</p>
+            </div>
+        </div>
+
+        <nav class="jk-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="landrecords.html">Land Records</a></li>
+                <li><a href="grievance.html">Grievance</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- ================= CONTACT CONTENT ================= -->
+<section class="contact-page">
+    <div class="contact-container">
+
+        <div class="contact-title">
+            <h1>Contact Us</h1>
+            <p>Get in touch with the JK Revenue Department for queries & assistance</p>
+        </div>
+
+        <div class="contact-grid">
+
+            <!-- FORM -->
+            <div class="contact-form">
+                <h2>Send us a Message</h2>
+
+                <form>
+                    <div class="form-row">
+                        <div class="field">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Enter your name">
+                        </div>
+                        <div class="field">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="Enter your email">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label>Subject</label>
+                        <input type="text" placeholder="Subject">
+                    </div>
+
+                    <div class="field">
+                        <label>Message</label>
+                        <textarea placeholder="Write your message"></textarea>
+                    </div>
+
+                    <button class="submit-btn">Send Message</button>
+                </form>
+            </div>
+
+            <!-- INFO -->
+            <div class="contact-info">
+                <h3>Office Information</h3>
+                <p><strong>Address:</strong> Civil Secretariat, Jammu / Srinagar</p>
+                <p><strong>Email:</strong> revenue-jk@gov.in</p>
+                <p><strong>Phone:</strong> +91-XXXX-XXXXX</p>
+                <p><strong>Office Hours:</strong> 10:00 AM – 5:00 PM</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- ================= LOGOS ================= -->
+    <!-- ================= LOGO STRIP ================= -->
+    <div class="services-logos">
+        <img src="./img/logo/e-gazette.png" alt="Data Gov Logo">
+        <img src="./img/logo/eci.png" alt="Digital India Logo">
+        <img src="./img/logo/goidirectory.png" alt="MyGov Logo">
+        <img src="./img/logo/incredible-india.png" alt="OpenData Logo">
+        <img src="./img/logo/open-data2.png" alt="eGazette Logo">
+        <img src="./img/logo/pg-portal.png" alt="eGazette Logo">
+    </div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="jk-footer">
+    <div class="footer-top">
+        <div>
+            <h3>JK Revenue Department</h3>
+            <p>Responsible for land records and revenue services across J&K.</p>
+        </div>
+        <div>
+            <h3>Important Links</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Land Records</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3>Citizen Services</h3>
+            <ul>
+                <li>Income Certificate</li>
+                <li>Domicile Certificate</li>
+                <li>Land Mutation</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p>Email: revenue-jk@gov.in</p>
+            <p>Office: 10 AM – 5 PM</p>
+        </div>
+    </div>
+
+    <div class="footer-middle">
+        Transparency | Accountability | Digital Governance | Citizen First
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 JK Revenue Department | Academic Purpose
+    </div>
+</footer>
+
+</body>
+</html>
